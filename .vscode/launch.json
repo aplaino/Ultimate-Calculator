@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Banner",
+      "request": "launch",
+      "mainClass": "com.example.app.Banner",
+      "projectName": "app"
+    },
+    {
+      "type": "java",
+      "name": "Launch Main",
+      "request": "launch",
+      "mainClass": "com.example.app.App",
+      "projectName": "app"
+    }
+  ]
+}

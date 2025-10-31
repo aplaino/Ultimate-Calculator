@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Maven: test",
+      "type": "shell",
+      "command": "mvn -q -DskipTests=false test",
+      "group": "test",
+      "problemMatcher": [
+        "$javamaven"
+      ]
+    },
+    {
+      "label": "Gradle: test",
+      "type": "shell",
+      "command": "./gradlew test",
+      "group": "test"
+    },
+    {
+      "label": "Maven: spotless apply",
+      "type": "shell",
+      "command": "mvn -q spotless:apply",
+      "group": "build"
+    },
+    {
+      "label": "Gradle: spotless apply",
+      "type": "shell",
+      "command": "./gradlew spotlessApply",
+      "group": "build"
+    }
+  ]
+}

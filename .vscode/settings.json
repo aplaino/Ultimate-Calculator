@@ -1,0 +1,31 @@
+{
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.jdt.ls.java.home": "/lib/jvm/java-17-openjdk-amd64",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-17",
+      "path": "/lib/jvm/java-17-openjdk-amd64",
+      "default": true
+    },
+    {
+      "name": "JavaSE-17",
+      "path": "/lib/jvm/openjdk-17"
+    },
+    {
+      "name": "JavaSE-17",
+      "path": "/lib/jvm/java-1.17.0-openjdk-amd64"
+    }
+  ],
+  "java.format.settings.url": ".vscode/google-style.xml",
+  "java.format.settings.profile": "GoogleStyle",
+  "editor.formatOnSave": true,
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "editor.rulers": [
+    100
+  ],
+  "java.test.config": {
+    "workingDirectory": "${workspaceFolder}"
+  },
+  "java.compile.nullAnalysis.mode": "automatic"
+}

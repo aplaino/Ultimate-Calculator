@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE profiles PUBLIC "-//Eclipse.org//DTD Eclipse Profiles 1.0//EN" "http://www.eclipse.org/org/documents/profiles/profiles-1.0.dtd">
+<profiles version="12">
+  <profile kind="CodeFormatterProfile" name="GoogleStyle" version="12">
+    <setting id="org.eclipse.jdt.core.formatter.tabulation.char" value="space"/>
+    <setting id="org.eclipse.jdt.core.formatter.tabulation.size" value="2"/>
+  </profile>
+</profiles>
