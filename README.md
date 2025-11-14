@@ -1,11 +1,12 @@
 # ULTIMITE CALCULATOR
 
-A Java/Maven **expression-tree calculator** with a friendly REPL and ASCII banner.
+A Java/Maven expression-tree calculator.
+
 Parses infix math (with variables, unary minus, and parentheses) into a binary tree and evaluates it using `BigDecimal` precision. Easily extensible via pluggable operators/functions.
 
 ---
 
-## ✨ Features
+## Features
 - Infix parsing → binary `StringTree`
 - REPL with history-like workflow (stdin)
 - Variables & assignment (`x = 2+3`) + special `ans`
@@ -16,13 +17,13 @@ Parses infix math (with variables, unary minus, and parentheses) into a binary t
 
 ---
 
-## 📦 Requirements
+## Requirements
 - **Java 17+**
 - **Maven 3.8+**
 
 ---
 
-## 🧪 Quick Start
+## Quick Start
 
 ```bash
 # compile & run via exec plugin (see pom.xml)
